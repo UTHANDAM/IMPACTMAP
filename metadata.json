@@ -1,0 +1,6 @@
+{
+  "name": "IMPACTMAP",
+  "description": "Evidence-backed, change-aware knowledge intelligence platform for tracing requirements, dependencies, document versions, and downstream impacts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
